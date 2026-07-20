@@ -1,0 +1,9 @@
+{
+  "name": "Java + MySQL JDBC",
+  "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [3306],
+  "postCreateCommand": "java -version && mvn -version"
+}
